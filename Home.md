@@ -2,20 +2,20 @@
 A chatbot integrated with Agile board
 
 ## Flow Management
-* Create a development branch
-* Merge branch to master
+###  Create a development branch
+###  Merge branch to master
 
 ## Task Management
-* Add task
-* Delete task
-* Move task 
-* Manage time for each task
-* Assign a team member to the task
-* Remove team member from the task
+### Add task
+### Delete task
+### Move task 
+### Manage time for each task
+### Assign a team member to the task
+### Remove team member from the task
 
 ## Progress Notification
-* Notify the latest progress
-* Lookup for the burndown chart
+### Notify the latest progress
+### Lookup for the burndown chart
 
 ## Team Members
 
