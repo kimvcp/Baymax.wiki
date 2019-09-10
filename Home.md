@@ -1,10 +1,9 @@
-Welcome to the Baymax wiki!
-Project Title
-
-Project Description
+# Baymax
+A chatbot integrated with Agile board
 
 Epics
 - Features
 - Stories
 
 Team Members
+- 
