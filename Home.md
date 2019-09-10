@@ -11,13 +11,13 @@ A chatbot integrated with Agile board
 
 ## Epic2: Task Management
 ### Add task
--
+- As a user, I want to add a single task by the chatbot with just a single command.
 
 ### Delete task
--
+- As a user, I want the chatbot to simply delete tasks I remove.
 
 ### Move task 
--
+- As a user, I want the chatbot to move a task from one column to another column. 
 
 ### Manage time for each task
 -
@@ -34,7 +34,8 @@ A chatbot integrated with Agile board
 -
 
 ### Lookup for the burndown chart
--
+- As a user, I want to know the amount of time remaining for the sum of all the requirements on the sprint backlog and daily status.
+
 
 
 ## Team Members
