@@ -1,18 +1,21 @@
 # Baymax
 A chatbot integrated with Agile board
 
-## Epics
-## Features
-* Notify the latest progress
-* Lookup for the burndown chart
+## Flow Management
+* Create a development branch
+* Merge branch to master
+
+## Task Management
 * Add task
 * Delete task
 * Move task 
 * Manage time for each task
-* Create a development branch
-* Merge branch to master
 * Assign a team member to the task
 * Remove team member from the task
+
+## Progress Notification
+* Notify the latest progress
+* Lookup for the burndown chart
 
 ## Team Members
 
@@ -22,4 +25,4 @@ A chatbot integrated with Agile board
  6010545897   |  kimvcp       |   Vichaphol Thamsuthikul 
  6010546630   |  Kittinske15  |   Kittin Vatabutr
  6210041655   |  Osksvn       |   Oskar Svensson
- 6210050123   |               |   Kimberly Wyss
+ 6210050123   |  kimbiw       |   Kimberly Wyss
