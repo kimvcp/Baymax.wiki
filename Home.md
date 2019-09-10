@@ -7,7 +7,7 @@ A chatbot integrated with Agile board
 * Lookup for the burndown chart
 * Add task
 * Delete task
-* Move task1. 
+* Move task 
 * Manage time for each task
 * Create a development branch
 * Merge branch to master
