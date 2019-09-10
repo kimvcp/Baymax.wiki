@@ -3,7 +3,10 @@ A chatbot integrated with Agile board
 
 ## Flow Management
 ###  Create a development branch
+- 
+
 ###  Merge branch to master
+- 
 
 ## Task Management
 ### Add task
