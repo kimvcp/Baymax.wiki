@@ -8,6 +8,7 @@ A chatbot integrated with Agile board
 ###  Merge branch to master
 - 
 
+
 ## Epic2: Task Management
 ### Add task
 -
@@ -26,6 +27,7 @@ A chatbot integrated with Agile board
 
 ### Remove team member from the task
 -
+
 
 ## Epic3: Progress Notification
 ### Notify the latest progress
