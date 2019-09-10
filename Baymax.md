@@ -1,5 +1,4 @@
-# Baymax
-A chatbot integrated with Agile board
+Chatbot integrated with Agile board
 
 ## Epic1: Flow Management
 ###  Create a development branch
