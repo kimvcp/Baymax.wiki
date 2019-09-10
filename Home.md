@@ -6,8 +6,8 @@ A chatbot integrated with Agile board
 - Stories
 
 ## Team Members
-GitHub       |           Name           |               Roles
--------------|--------------------------|-------------------------------------
-bankeez      |   Piyawat Setthitikun    |              Developer
-kimvcp       |   Vichaphol Thamsuthikul |              Developer
-Kittinske15  |   Kittin Vatabutr        |              Developer
+ Student ID   |    GitHub     |        Name           
+--------------|---------------|---------------------------
+ 6010545854   |  bankkeez     |   Piyawat Setthitikun    
+ 6010545897   |  kimvcp       |   Vichaphol Thamsuthikul 
+ 6010546630   |  Kittinske15  |   Kittin Vatabutr        
