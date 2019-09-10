@@ -1,5 +1,3 @@
-Chatbot integrated with Agile board
-
 ## Epic1: Flow Management
 ###  Create a development branch
 - As a user, I want Baymax to create a new development branch in the repository with a single command. 
