@@ -1,24 +1,39 @@
 # Baymax
 A chatbot integrated with Agile board
 
-## Flow Management
+## Epic1: Flow Management
 ###  Create a development branch
 - 
 
 ###  Merge branch to master
 - 
 
-## Task Management
+## Epic2: Task Management
 ### Add task
-### Delete task
-### Move task 
-### Manage time for each task
-### Assign a team member to the task
-### Remove team member from the task
+-
 
-## Progress Notification
+### Delete task
+-
+
+### Move task 
+-
+
+### Manage time for each task
+-
+
+### Assign a team member to the task
+-
+
+### Remove team member from the task
+-
+
+## Epic3: Progress Notification
 ### Notify the latest progress
+-
+
 ### Lookup for the burndown chart
+-
+
 
 ## Team Members
 
